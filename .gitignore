@@ -1,0 +1,5 @@
+/netlog
+/loggen
+*.exe
+*.prof
+/big-*.log
